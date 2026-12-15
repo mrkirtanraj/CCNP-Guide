@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">CCNP Guide</string>
+    <string name="app_tagline">Routing &amp; Switching 2-eBook Combo</string>
+    <string name="nav_library">Library</string>
+    <string name="nav_reference">CLI Ref</string>
+    <string name="nav_quiz">Quiz</string>
+    <string name="nav_notes">Bookmarks</string>
+    <string name="unlock_cta_price">Unlock Full Combo · ₹149</string>
+    <string name="unlock_badge_pro">Full Access Unlocked</string>
+    <string name="restore_purchase">Restore Purchase</string>
+    <string name="offline_ready_badge">100% Offline Ready</string>
+    <string name="cd_back">Navigate back</string>
+    <string name="cd_bookmark">Toggle page bookmark</string>
+    <string name="cd_add_note">Add or edit page note</string>
+    <string name="cd_reader_theme">Change reading theme</string>
+    <string name="cd_contents_drawer">Open book chapters</string>
+    <string name="cd_zoom_reset">Reset page zoom</string>
+    <string name="cd_locked_chapter">Locked chapter, requires ₹149 unlock</string>
+</resources>
